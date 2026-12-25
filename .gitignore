@@ -1,10 +1,27 @@
+
+# Python cache
 __pycache__/
 *.py[cod]
+
+# Virtual environment
 .venv/
 venv/
-.env
-.pytest_cache/
-.coverage
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Generated machine learning models
 models/*.joblib
 models/*.pkl
+
+# Generated results
+results/*.csv
 results/*.png
+results/*.json
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Operating system files
+.DS_Store
+Thumbs.db
